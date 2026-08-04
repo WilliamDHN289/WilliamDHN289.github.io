@@ -3,11 +3,11 @@
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
 
-    <h2 class="archive__item-title" itemprop="headline">
+    <h2 class="archive__item-title" itemprop="headline" style="margin-bottom: 0.2em;">
       <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
     </h2>
 
-    <p class="page__meta" style="margin-top: 0;">
+    <p style="margin-top: 0; font-size: 0.85em;">
       {% if post.context %}{{ post.context }}{% endif %}
       {% if post.context and post.institution %}, {% endif %}
       {% if post.institution %}{{ post.institution }}{% endif %}
@@ -15,15 +15,13 @@
       {% if post.daterange %} &middot; {{ post.daterange }}{% endif %}
     </p>
 
-    {% if post.excerpt %}
-      <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>
-    {% endif %}
-
     {% if post.stack %}
-      <p style="font-size: 0.8em;"><strong>Stack:</strong> {{ post.stack }}</p>
+      <p style="font-size: 0.85em;"><strong>Stack:</strong> {{ post.stack }}</p>
     {% endif %}
 
-    <p><a href="{{ base_path }}{{ post.url }}">Read more</a>{% if post.codeurl %} | <a href="{{ post.codeurl }}">Code</a>{% endif %}</p>
+    {% if post.codeurl %}
+      <p style="font-size: 0.85em;"><a href="{{ post.codeurl }}">Code</a></p>
+    {% endif %}
 
   </article>
 </div>

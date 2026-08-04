@@ -9,13 +9,14 @@
       {% else %}
         {{ post.title }}
       {% endif %}
-      {% if post.status %}
-        <span style="font-size: 0.62em; font-weight: 400; color: var(--global-text-color-light);">{{ post.status }}</span>
-      {% endif %}
     </h2>
 
     {% if post.authors %}
-      <p style="margin-top: 0;">{{ post.authors }}</p>
+      <p style="margin: 0;">{{ post.authors }}</p>
+    {% endif %}
+
+    {% if post.status %}
+      <p style="margin-top: 0;"><em>{{ post.status }}</em></p>
     {% endif %}
 
   </article>

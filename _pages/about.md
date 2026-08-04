@@ -33,9 +33,11 @@ News
 
 Education
 ======
-* **University of California, Berkeley** — MEng, Industrial Engineering & Operations Research, Aug 2025 – May 2026
+* **University of California, Berkeley**
+  <br />MEng, Industrial Engineering & Operations Research, Aug 2025 – May 2026
   <br />Optimization, Machine Learning, Stochastic Modeling
-* **The Chinese University of Hong Kong, Shenzhen** — BSc, Data Science and Big Data Technology, Sep 2021 – May 2025
+* **The Chinese University of Hong Kong, Shenzhen**
+  <br />BSc, Data Science and Big Data Technology, Sep 2021 – May 2025
   <br />Visiting Student, University of California, Berkeley
 
 
