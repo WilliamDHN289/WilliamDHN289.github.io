@@ -7,8 +7,6 @@ author_profile: true
 
 {% include base_path %}
 
-<p>Papers in circulation, under review, or in preparation. Comments are always welcome — please <a href="mailto:121090096_dhn@berkeley.edu">email me</a>.</p>
-
 {% for post in site.workingpapers reversed %}
   {% include archive-single-workingpaper.html %}
 {% endfor %}
@@ -16,13 +14,6 @@ author_profile: true
 {% if site.publications.size > 0 %}
   <h2>Publications</h2><hr />
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    {% include archive-single-workingpaper.html %}
   {% endfor %}
 {% endif %}
-
-<h2>Work in Progress</h2><hr />
-
-<ul>
-  <li><strong>An AI Agent for Aviation Safety Analysis</strong> — mechanism-cluster retrieval over NTSB accident narratives with Prof. Gabriel Gomes (UC Berkeley) and Woolpert Inc. <a href="{{ base_path }}/research/aviation-safety-ai-agent/">Project page</a></li>
-  <li><strong>Managing Multihoming Workers in the Gig Economy</strong> — adversarial (WGAN-GP) estimation of the structural primitives behind driver multihoming, with Prof. Park Sinchaisri (Haas). <a href="{{ base_path }}/research/multihoming-adversarial-estimation/">Project page</a></li>
-</ul>

@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Download: [**Academic CV (PDF)**](/files/Haonan_Deng_CV.pdf) &nbsp;·&nbsp; [**Engineering resume (PDF)**](/files/Haonan_Deng_Resume.pdf)
+Download: [**CV (PDF)**](/files/Haonan_Deng_CV.pdf)
 
 Berkeley, CA · [121090096_dhn@berkeley.edu](mailto:121090096_dhn@berkeley.edu) · [LinkedIn](https://www.linkedin.com/in/williamdhn) · [GitHub](https://github.com/WilliamDHN289)
 

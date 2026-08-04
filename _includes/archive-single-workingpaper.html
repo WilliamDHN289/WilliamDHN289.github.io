@@ -3,38 +3,20 @@
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/ScholarlyArticle">
 
-    <h2 class="archive__item-title" itemprop="headline">
-      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
+    <h2 class="archive__item-title" itemprop="headline" style="margin-bottom: 0.2em;">
+      {% if post.paperurl %}
+        <a href="{{ post.paperurl }}">{{ post.title }}</a>
+      {% else %}
+        {{ post.title }}
+      {% endif %}
+      {% if post.status %}
+        <span style="font-size: 0.62em; font-weight: 400; color: var(--global-text-color-light);">{{ post.status }}</span>
+      {% endif %}
     </h2>
 
     {% if post.authors %}
-      <p style="margin-bottom: 0.25em;">{{ post.authors }}</p>
+      <p style="margin-top: 0;">{{ post.authors }}</p>
     {% endif %}
-
-    {% if post.venue or post.date %}
-      <p class="page__meta" style="margin-top: 0;">
-        {% if post.venue %}<i>{{ post.venue }}</i>{% endif %}
-        {% if post.venue and post.date %} &middot; {% endif %}
-        {% if post.date %}{{ post.date | date: "%B %Y" }}{% endif %}
-        {% if post.pages %} &middot; {{ post.pages }} pages{% endif %}
-      </p>
-    {% endif %}
-
-    {% if post.status %}
-      <p><strong>Status:</strong> {{ post.status }}</p>
-    {% endif %}
-
-    {% if post.excerpt %}
-      <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>
-    {% endif %}
-
-    <p>
-      <a href="{{ base_path }}{{ post.url }}">Details</a>
-      {% if post.paperurl %} | <a href="{{ post.paperurl }}">SSRN / DOI</a>{% endif %}
-      {% if post.pdfurl %} | <a href="{{ post.pdfurl }}">PDF</a>{% endif %}
-      {% if post.slidesurl %} | <a href="{{ post.slidesurl }}">Slides</a>{% endif %}
-      {% if post.bibtexurl %} | <a href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
-    </p>
 
   </article>
 </div>

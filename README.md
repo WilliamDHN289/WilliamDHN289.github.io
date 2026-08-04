@@ -41,13 +41,11 @@
 | `_pages/research.html` | Research 列表页 |
 | `_pages/workingpapers.html` | Working Papers 列表页 |
 | `_pages/portfolio.html` | Projects 列表页（permalink 是 `/projects/`） |
-| `_pages/talks.html` | Talks 页面 |
-| `_workingpapers/` | **每篇 working paper 一个 md 文件** |
+| `_workingpapers/` | **每篇 working paper 一个 md 文件**（只有 front matter，无正文） |
 | `_research/` | 每个研究项目一个 md 文件 |
 | `_portfolio/` | 每个课程 / 工程项目一个 md 文件 |
 | `_publications/` | 正式发表的论文（目前为空） |
-| `_talks/` | 报告（目前 Talks 页用的是手写列表，这里为空） |
-| `files/` | 简历 PDF（`Haonan_Deng_CV.pdf`、`Haonan_Deng_Resume.pdf`） |
+| `files/` | CV PDF（`Haonan_Deng_CV.pdf`） |
 | `images/profile.jpg` | 侧边栏头像 |
 
 ---
@@ -56,42 +54,36 @@
 
 ### 加一篇新的 Working Paper
 
-在 `_workingpapers/` 下复制一份现有文件（文件名格式 `YYYY-MM-DD-短标题.md`），改 front matter：
+Working Papers 页面**只显示三样东西：标题、作者、状态**。标题直接链到 SSRN/DOI，没有站内详情页（`_config.yml` 里这个 collection 是 `output: false`，纯数据）。
+
+在 `_workingpapers/` 下复制一份现有文件（文件名格式 `YYYY-MM-DD-短标题.md`），整个文件就只有 front matter：
 
 ```yaml
 ---
 title: "论文标题"
 collection: workingpapers
-permalink: /workingpapers/short-name/     # 结尾的 / 不要漏
-excerpt: '一段话摘要，会显示在列表页'
-date: 2026-08-04                          # 用于排序（新的排在上面）
-authors: 'Haonan Deng and Coauthor Name'
-venue: 'SSRN Working Paper'
-pages: 71
-status: '投稿 / 修回状态，会显示成 Status: ...'
-paperurl: 'https://doi.org/...'           # SSRN / DOI 链接
-pdfurl: '/files/paper.pdf'                # 可选，本地 PDF
-slidesurl: '/files/slides.pdf'            # 可选
+date: 2026-08-04                                   # 只用于排序（新的排在上面）
+authors: 'Haonan Deng, Coauthor Name'
+status: 'MSOM Major Revision · INFORMS RMP 2026'   # 显示在标题右边的小字
+paperurl: 'https://doi.org/...'                    # 标题的超链接；留空标题就不可点
 ---
 ```
 
-`---` 下面的正文就是这篇论文的详情页内容（Markdown）。
-
 ### 论文正式发表后
 
-把它从 `_workingpapers/` 移到 `_publications/`，把 `collection:` 改成 `publications`，并加一行 `category: manuscripts`（或 `conferences` / `books`）。Working Papers 页面会自动在下方多出一个 "Publications" 区块（`_publications/` 非空时才显示）。
+把它从 `_workingpapers/` 移到 `_publications/`，把 `collection:` 改成 `publications`，`status` 改成期刊卷期即可。Working Papers 页面会自动在下方多出一个 "Publications" 区块（`_publications/` 非空时才显示），样式和上面一致。
 
 ### 加一个研究项目 / 课程项目
 
-分别在 `_research/` 或 `_portfolio/` 里复制一个文件改内容即可，字段含义看现有文件（`role`、`institution`、`advisor`、`daterange`、`methods` / `stack`）。
+分别在 `_research/` 或 `_portfolio/` 里复制一个文件改内容即可。这两类**有**站内详情页：`excerpt` 显示在列表页，`---` 以下的正文是详情页内容；其余字段含义看现有文件（`role`、`institution`、`advisor`、`daterange`、`methods` / `stack`）。
 
-### 加一个 Talk
+### 加一个 Conference Presentation
 
-目前 `_pages/talks.html` 里 "Conference Presentations" 是手写的列表，直接改 HTML 即可。如果以后想用结构化方式管理，在 `_talks/` 下新建 md 文件（需要 `title` / `collection: talks` / `type` / `venue` / `date` / `location`），Talks 页面会自动多出 "Other Talks" 区块。
+Talks 栏目已删除，会议报告记录在 `_pages/cv.md` 的 "Conference Presentations" 一节，直接加一行即可。
 
-### 更新简历 PDF
+### 更新 CV PDF
 
-直接覆盖 `files/Haonan_Deng_CV.pdf` 和 `files/Haonan_Deng_Resume.pdf`（文件名保持不变，页面链接就不用改）。同时记得更新 `_pages/cv.md` 里的 HTML 版内容。
+直接覆盖 `files/Haonan_Deng_CV.pdf`（文件名保持不变，页面链接就不用改）。同时记得更新 `_pages/cv.md` 里的 HTML 版内容。
 
 ### 换头像
 

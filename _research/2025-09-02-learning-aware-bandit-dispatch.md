@@ -12,7 +12,7 @@ methods: 'Combinatorial semi-bandits, regret analysis, self-normalized confidenc
 paperurl: 'https://doi.org/10.2139/ssrn.7151739'
 ---
 
-**Working paper:** *Dispatching to Develop: Worker Agency and Workforce Development in Gig Platforms* (with Park Sinchaisri) — [SSRN](https://doi.org/10.2139/ssrn.7151739). Major revision at *Manufacturing & Service Operations Management* (MSOM); accepted at the 2026 INFORMS Revenue Management & Pricing (RMP) Section Conference. See the [working paper page](/workingpapers/dispatching-to-develop/).
+**Working paper:** *Dispatching to Develop: Worker Agency and Workforce Development in Gig Platforms* (with Park Sinchaisri) — [SSRN](https://doi.org/10.2139/ssrn.7151739). Major revision at *Manufacturing & Service Operations Management* (MSOM); presented at the 2026 INFORMS Revenue Management & Pricing (RMP) Section Conference.
 
 The problem
 ======
