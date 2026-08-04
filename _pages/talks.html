@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Talks & Presentations"
+permalink: /talks/
+author_profile: true
+---
+
+{% include base_path %}
+
+<h2>Conference Presentations</h2><hr />
+
+<ul>
+  <li>
+    <strong>Dispatching to Develop: Worker Agency and Workforce Development in Gig Platforms</strong><br />
+    2026 INFORMS Revenue Management &amp; Pricing (RMP) Section Conference &mdash; <em>accepted</em><br />
+    <a href="{{ base_path }}/workingpapers/dispatching-to-develop/">Paper details</a>
+  </li>
+</ul>
+
+{% if site.talks.size > 0 %}
+  <h2>Other Talks</h2><hr />
+  {% for post in site.talks reversed %}
+    {% include archive-single-talk.html %}
+  {% endfor %}
+{% endif %}

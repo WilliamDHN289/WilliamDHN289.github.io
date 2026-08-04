@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>My work sits at the intersection of <strong>online learning</strong>, <strong>operations of digital platforms</strong>, and <strong>applied machine learning</strong>. The common thread is sequential decision-making when the environment is not passive: workers accept or decline, competitors bid, and today's decision changes tomorrow's capability. Each project below pairs a formal model with an implementation on real data.</p>
+
+<p>Papers in circulation are listed on the <a href="{{ base_path }}/workingpapers/">Working Papers</a> page.</p>
+
+{% for post in site.research reversed %}
+  {% include archive-single-research.html %}
+{% endfor %}
