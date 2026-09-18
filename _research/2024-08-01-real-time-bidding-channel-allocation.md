@@ -9,6 +9,7 @@ role: 'Research Assistant'
 institution: 'CUHK-Shenzhen, in collaboration with Tencent Inc.'
 advisor: 'Prof. Xiaoying Tang'
 methods: 'Cooperative game theory, Shapley value, online algorithms, second-price multi-slot auctions, recommender retrieval'
+codeurl: 'https://github.com/WilliamDHN289/Resource-Allocation-for-Advertisement-Retrieving-Channel'
 ---
 
 The problem

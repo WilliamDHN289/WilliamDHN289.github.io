@@ -9,6 +9,7 @@ role: 'Research Assistant'
 institution: 'CUHK-Shenzhen'
 advisor: 'Prof. Guillermo Gallego'
 methods: 'Nested Logit Model, LP/MIP formulations (PuLP, Gurobi), Gumbel utility sampling, heuristic design and benchmarking'
+codeurl: 'https://github.com/WilliamDHN289/Max-H-Heuristic-Simulation'
 ---
 
 The problem

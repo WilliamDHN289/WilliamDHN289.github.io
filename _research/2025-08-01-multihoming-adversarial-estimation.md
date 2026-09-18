@@ -9,6 +9,7 @@ role: 'Research Assistant'
 institution: 'Haas School of Business, UC Berkeley'
 advisor: 'Prof. Wichinpong Park Sinchaisri'
 methods: 'Adversarial / simulated-moment estimation, WGAN-GP, bootstrap inference, gradient clipping, KL-divergence evaluation'
+codeurl: 'https://github.com/WilliamDHN289/Multihoming_GAN'
 ---
 
 The problem

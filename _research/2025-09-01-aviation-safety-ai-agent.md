@@ -9,6 +9,7 @@ role: 'Research Assistant'
 institution: 'UC Berkeley'
 advisor: 'Prof. Gabriel Gomes and Woolpert Inc.'
 methods: 'TF-IDF + SGD classifiers, MiniLM sentence embeddings, UMAP, HDBSCAN, geo-KMeans, FastAPI, Docker'
+codeurl: 'https://github.com/WilliamDHN289/NTSB_reader'
 ---
 
 The problem
